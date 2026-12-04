@@ -240,22 +240,31 @@ My engineering principles:
 
 ---
 
-## GitHub Activity
+## GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanBernal13&theme=github-dark&hide_border=true&area=true" alt="GitHub Activity Graph" width="95%" />
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JuanBernal13&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
+
+---
+
+## GitHub Contribution
+
+<!--
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="dist/github-snake.svg" />
+  <img alt="github-snake" src="dist/github-snake.svg" />
+</picture>
+-->
 
 ---
 
 <div align="center">
 
-**Computer Science · Software Engineering · Artificial Intelligence · Mathematics**
+**Open to software engineering opportunities** · Based in Bogotá, Colombia
 
-Interested in engineering, research, and technically challenging problems.
-
-[LinkedIn](https://linkedin.com/in/juan-andres-bernal/) · [Portfolio](https://juanbernal13.github.io/) · [Email](mailto:juan.bernal.2004.gil@gmail.com)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=juanbernal13&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
